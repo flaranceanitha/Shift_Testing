@@ -1,0 +1,145 @@
+Shift Testing Assignment
+1. What is the difference between Shift Left Testing and Shift Right Testing?
+In traditional software development, testing was performed only after the development phase was completed.
+This often led to late defect discovery, high fixing costs, and delayed releases.
+To overcome these issues, modern software development practices such as Agile and DevOps introduced Shift Left Testing and Shift Right Testing.
+
+Shift Left Testing:
+Shift Left Testing refers to the practice of moving testing activities to earlier phases of the SDLC,
+such as requirement analysis and design. The idea is to test as early as possible to prevent defects rather than detecting them later.
+In Shift Left Testing, testing does not wait until coding is complete. Instead, testers are involved from the beginning of the project.
+By validating requirements, design, and code early, teams can identify issues before they become costly problems.
+
+Testing Activities in Shift Left
+1.Requirement Analysis Testing
+Testers review requirement documents
+Identify ambiguities, missing requirements, and contradictions
+Ensure requirements are testable and clear
+2.Design Validation
+Review system architecture and design documents
+Validate workflows and data flow
+Identify potential performance or security risks early
+3.Static Testing
+Code reviews
+Walkthroughs
+Inspections without executing the code
+4.Early Automation
+Unit tests written alongside development
+Test cases automated before full application is built
+This approach focuses on defect prevention rather than defect correction.
+
+Benefits of Shift Left Testing
+
+Defects are detected early.
+Reduced cost of fixing bugs.
+Improved code quality.
+Faster development cycles.
+Better collaboration between developers and testers.
+Lower risk of project failure.
+
+Shift Right Testing
+Shift Right Testing is the practice of testing after the application is deployed to production, focusing on real-user behavior, system performance, and reliability.
+Shift Right Testing acknowledges that not all issues can be found before release. By monitoring the application in production, teams can understand how the software behaves under real-world conditions.
+This approach focuses on continuous learning and improvement using live data.
+
+Testing Activities in Shift Right
+1.Production Monitoring
+Track application logs
+Monitor error rates
+Identify crashes or failures
+2.User Behavior Analysis
+Analyze how users interact with the application
+Identify unused or confusing features
+3.Performance Monitoring
+Monitor response times
+Identify bottlenecks under real traffic
+4.A/B Testing
+Test different versions of a feature
+Compare user engagement and performance
+5.Feedback Collection
+Collect customer feedback
+Improve features based on user needs.
+
+Benefits of Shift Right Testing
+
+Improves real user experience
+Detects production-specific issues
+Enhances system reliability
+Helps optimize performance
+Supports continuous improvement
+____________________________________________________________________________________
+| Aspect          | Shift Left Testing            | Shift Right Testing            |
+| --------------- | ----------------------------- | ------------------------------ |
+| SDLC Phase      | Early phases                  | Post-production                |
+| Main Goal       | Prevent defects               | Improve system using real data |
+| Focus           | Requirements & design quality | User experience & performance  |
+| Cost Impact     | Lower fixing cost             | Insights for improvement       |
+| Feedback Source | Internal team                 | Real users                     |
+|_________________|_______________________________|________________________________|
+
+2. Explain about continuous Testing
+Continuous Testing:
+Continuous Testing is the process of automatically executing tests throughout the SDLC to provide fast feedback on software quality and business risks.
+It is a core practice in Agile and DevOps, enabling frequent and reliable releases.
+In Continuous Testing, tests are not performed at a single phase. Instead, they are executed every time a change is made, ensuring that the application remains stable and functional.
+It integrates testing into CI/CD pipelines, making quality a continuous activity.
+
+Early & Frequent Testing: Tests run continuously from the earliest stages of development, catching issues when they are cheapest to fix.
+Automation-Driven: Relies heavily on automated tests (unit, API, integration, performance) triggered by code changes.
+Integrated into CI/CD: Tests are part of the automated pipeline; successful tests allow code to move forward, while failures stop the process and alert developers immediately.
+Rapid Feedback Loop: Provides quick insights into business risks and code quality, enabling faster fixes and deployments
+
+Continuous Testing Lifecycle
+1. Code Commit
+Developers commit code changes to the version control system.
+2. Automated Test Execution
+Automated tests such as unit, integration, and regression tests run automatically.
+3. Feedback Generation
+Test results are generated immediately.
+4. Defect Fixing
+Developers fix issues quickly before moving forward.
+5. Continuous Deployment
+Only quality-validated builds are deployed.
+
+Continuous Testing Methodologies
+Continuous testing is a process where various tests are run throughout the software development cycle to make sure the system is reliable, secure, performs well, and is easy to use.
+
+1. Shift-Left Testing:
+This method focuses on testing early, right at the beginning of the development process. 
+By catching problems early on, teams can prevent bigger issues from developing, making it easier to fix them and reducing the costs of making changes later.
+2. Shift-Right Testing: 
+Shift-right testing happens later in the development cycle. The goal here is to improve the software's user experience, performance, and ability to handle failures. 
+It focuses on making sure the software works well in real-world conditions and can handle unexpected situations.
+3. Smoke Tests: 
+Smoke tests are quick checks, often automated, that identify major issues early on.
+They're not detailed but offer a fast way to catch big problems right away, helping ensure that the software is in good shape before diving into more in-depth testing.
+4. Unit Testing: 
+Unit tests are used to check small pieces of the software, like individual functions or modules.
+These tests help ensure that the code works correctly, checking for things like stress, load, or memory leaks, to make sure each part functions as expected without issues.
+5. Integration Testing: 
+This type of testing makes sure that the different parts of the software work together smoothly.
+It tests how modules interact with each other, helping to identify issues when the system is handling multiple tasks or working with external services.
+6. Performance Testing:
+Performance testing checks how well the software performs, not just by itself, but in the context of the entire system. 
+This includes testing the software alongside hardware and middleware, as it would be in a real production environment, to ensure it works as intended under normal conditions.
+7. Functional Testing: 
+Functional testing ensures that the software works as expected from a user’s perspective. 
+It checks whether workflows are functioning properly, like making sure a supply chain system notifies the right people when inventory is ready for shipping.
+8. Non-Functional Testing:
+Unlike functional testing, non-functional testing focuses on things like performance, reliability, response time, and scalability. 
+It looks at how well the software meets the desired experience from the user, even in areas that aren’t directly about the software’s main functions.
+9. Regression Testing:
+Regression testing checks whether recent changes in the software have affected its performance or functionality. 
+It makes sure that any fixes or updates haven’t broken anything that was previously working, ensuring the system remains stable.
+10. User-Acceptance Testing (UAT):
+Also known as application testing or end-user testing, UAT involves real users testing the software in real-world situations.
+It ensures the software meets customer needs and expectations. A common example of UAT is beta testing, where a group of users tries the software before its official release.
+
+Benefits:
+Faster Delivery: Reduces delays by finding and fixing bugs early.
+Improved Quality: Catches issues quickly, leading to more stable software.
+Reduced Risk: Aligns testing with business goals, ensuring releases meet quality standards.
+Supports DevOps: Enables frequent releases and continuous integration/delivery. 
+
+
+
